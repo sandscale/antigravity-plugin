@@ -1,0 +1,12 @@
+{
+  "sandscale": {
+    "SessionStart": [
+      {
+        "command": "sh ./scripts/sandscale-hook.sh session-start",
+        "timeout": 10,
+        "type": "command"
+      }
+    ],
+    "enabled": true
+  }
+}
