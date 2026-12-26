@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "sandscale",
+  "displayName": "Sandscale",
+  "description": "Run builds, tests, installs and untrusted code in isolated Sandscale microVMs instead of on your machine, with secrets kept in Sandscale Vault.",
+  "version": "1.2.2",
+  "logo": "assets/icon.png",
+  "author": {
+    "name": "Sandscale, Inc.",
+    "email": "support@sandscale.dev"
+  },
+  "homepage": "https://sandscale.dev",
+  "repository": "https://github.com/sandscale/antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "sandbox",
+    "microvm",
+    "testing",
+    "ci",
+    "secrets",
+    "vault",
+    "mcp",
+    "cloud",
+    "build"
+  ],
+  "suggestedPrompts": [
+    "Run this project's tests in a Sandscale sandbox.",
+    "Fork a sandbox and try three fixes at once.",
+    "Install the dependencies in a Sandscale box, not on this machine."
+  ]
+}
