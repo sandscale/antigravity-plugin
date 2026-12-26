@@ -10,7 +10,7 @@ Sandscale gives every coding agent its own machine. This Antigravity plugin conn
 agy plugin install https://github.com/sandscale/antigravity-plugin
 ```
 
-Antigravity asks you to sign in to Sandscale the first time the agent uses the `sandscale` MCP server. To remove it, run `agy plugin uninstall sandscale`.
+Then sign in once (OAuth in your browser, no key in any file). In the Antigravity CLI the server first shows `[Auth Needed]`: type `/mcp`, select the sandscale server, press Enter, choose Authenticate, finish in the browser and paste the code it shows into the terminal. In the Antigravity App: Plugins, Installed, MCP Servers, Authenticate next to sandscale, then paste the code. Typing `/sandscale login` does nothing; `/sandscale-login` shows these steps. A session-start hook adds one quiet line per session while no sign-in is saved, and a plan line when the `sandscale` CLI is signed in. To remove it, run `agy plugin uninstall sandscale`.
 
 Only want the MCP server, without the rule and skills? Add this entry to Antigravity's MCP configuration file, in the `~/.gemini/config` folder:
 
@@ -36,6 +36,7 @@ Antigravity has no commands: each command of the other Sandscale plugins is a sk
 | - | - |
 | `/sandscale-batch` | Runs shards or a sweep as a batch and collects every result. |
 | `/sandscale-cleanup` | Stops every sandbox started in this conversation. |
+| `/sandscale-login` | Tells you exactly how to sign in to the Sandscale MCP server in your agent. |
 | `/sandscale-preview` | Starts the project's server in a sandbox and checks it through an exposed port. |
 | `/sandscale-run` | Runs a command or a script in a fresh sandbox and reports the result. |
 | `/sandscale-shell` | Opens a shell in a sandbox that keeps its state between commands. |
